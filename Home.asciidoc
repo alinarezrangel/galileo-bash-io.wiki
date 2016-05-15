@@ -1,0 +1,22 @@
+Galileo BASH IO, es una colección de programas escritos en BASH/Shell diseñados con el propósito de proveer al usuario una forma fácil y rápida de acceder a los pines E/S de la placa Galileo Gen 1.
+
+Los programas poseen nombre similares a sus equivalentes en la interfaz de Arduino, y proveen características especificas del hardware.
+
+Algunos ejemplos son:
+
+[source,bash]
+----
+# Parpadea un led en el pin 0 con intervalos de 1 segundo.
+pinMode.sh 0 in pullup # Declara el pin 0 como entrada con Pull-Up
+while true
+  do
+    digitalWrite.sh 0 1 # Escribe 1 en el pin 0
+    sleep 1
+    digitalWrite.sh 0 0 # Escribe 0 en el pin 0
+    sleep 1
+done
+----
+
+== Más documentación
+
+Si deseas acceder a más documentación sobre Galileo BASH IO, accede a su [página de github.io](http://alinarezrangel.github.io/galileo-bash-io/ "Galileo BASH IO").
