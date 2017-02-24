@@ -7,7 +7,7 @@ Algunos ejemplos son:
 [source,bash]
 ----
 # Parpadea un led en el pin 0 con intervalos de 1 segundo.
-pinMode.sh 0 in pullup # Declara el pin 0 como entrada con Pull-Up
+pinMode.sh 0 digital in pullup # Declara el pin 0 como entrada con Pull-Up
 while true
   do
     digitalWrite.sh 0 1 # Escribe 1 en el pin 0
